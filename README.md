@@ -120,14 +120,10 @@ python -m streamlit run app.py
 
 The app opens at `http://localhost:8501`. To chat in the terminal instead, run `python chat_cli.py`.
 
-## Usage
+### 7. Screenshot
 
-Example questions:
+<img width="1920" height="881" alt="Screenshot 2026-12-04 113543" src="https://github.com/user-attachments/assets/857d7db1-38c0-4546-90e0-f6dd380b7fbc" />
 
-- How much did Microsoft pay to acquire GitHub?
-- What does SpaceX lease in the Pacific for launches?
-- How does Google make money?
-- Then a follow-up: *When did that happen?*
 
 Sidebar settings:
 
